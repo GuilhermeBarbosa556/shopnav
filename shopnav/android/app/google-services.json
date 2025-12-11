@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649952119184",
+    "project_id": "shopnav-d3adf",
+    "storage_bucket": "shopnav-d3adf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649952119184:android:a464c3574d43abb7d60b15",
+        "android_client_info": {
+          "package_name": "com.example.shopnav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC49FvCGYNs5bGm7HxJCV76RdMl84ir4I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
